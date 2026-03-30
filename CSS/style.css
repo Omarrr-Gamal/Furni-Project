@@ -1,0 +1,273 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+button,
+a {
+  white-space: nowrap;
+}
+
+/* header */
+
+header {
+  background-color: rgb(59, 93, 80);
+  display: flow-root;
+}
+
+nav {
+  background-color: rgb(59, 93, 80);
+  z-index: 1000;
+}
+
+nav .nav-link {
+  position: relative;
+}
+
+nav .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 3px;
+  background-color: rgb(238, 238, 26);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+nav .nav-link:hover::after {
+  width: 100%;
+}
+
+nav .active {
+  color: white !important;
+}
+
+nav .active::after {
+  width: 100%;
+}
+
+.hero {
+  margin-top: 150px !important;
+}
+
+@media (min-width: 992px) {
+  .hero {
+    height: 360px;
+  }
+}
+
+.hero img,
+.hero-img {
+  position: relative;
+}
+
+/* hero dots */
+
+/* .hero .hero-img::before {
+  content: "";
+  position: absolute;
+  background-image: url(./../images/dots-light.svg);
+  width: 320px;
+  height: 210px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  right: -170px;
+  top: -0px;
+} */
+
+
+.hero h1 {
+  font-size: 60px;
+}
+
+.hero-buttons a {
+  transition: all 0.3s ease-in;
+  white-space: nowrap;
+}
+
+.hero-buttons :nth-child(1):hover {
+  background-color: transparent !important;
+  border: 2px white solid;
+  color: white;
+}
+
+.hero-buttons :nth-child(2):hover {
+  color: black !important;
+  background-color: #f4b804fa;
+}
+
+
+/* Product Section */
+
+.products,
+.WhyChoose,
+.Our-Team {
+  background-color: #dce5e477;
+}
+
+.layer::after {
+  content: "";
+  position: absolute;
+  background-color: #dce5e4;
+  border-radius: 20px;
+  left: 0;
+  bottom: 0;
+  height: 0;
+  width: 100%;
+  z-index: -10;
+  transition: all 0.4s ease;
+}
+
+.product-card:hover .layer::after {
+  height: 66%;
+}
+
+.product-card img {
+  transition: all 0.4s ease;
+}
+
+.product-card:hover img {
+  transform: translateY(-15px);
+}
+
+.Add.To.Char.Icon {
+  background-color: rgba(45, 46, 49, 0.882);
+  width: fit-content;
+  position: absolute;
+  bottom: 2%;
+  left: 43%;
+  transition: all 0.4s ease;
+  opacity: 0;
+}
+
+.product-card:hover .Add.To.Char.Icon {
+  opacity: 1;
+  bottom: -4%;
+}
+
+
+/* WhyChoose section */
+
+
+.WhyChoose img {
+  border-radius: 35px;
+}
+
+/* WhyChoose dots */
+
+/* .WhyChoose .img-div::before {
+  content: "";
+  position: absolute;
+  background-image: url(./../images//dots-yellow.svg);
+  width: 240px;
+  height: 210px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  right: 450px;
+  top: -80px;
+} */
+
+
+
+/* Testimonials */
+
+.Testimonials-img {
+  width: 90px;
+}
+
+
+/* Recent Blog */
+
+@media (min-width: 992px) {
+  .Recent-Blog {
+    padding-bottom: 190px !important;
+  }
+}
+
+.post-img {
+  border-radius: 25px;
+}
+
+
+/* footer */
+
+@media (min-width: 992px) {
+  .footer-img {
+    width: 400px !important;
+    position: absolute;
+    top: -130px;
+    right: 0;
+  }
+}
+
+footer a {
+  transition: all 0.3s ease-in-out !important;
+}
+
+footer a:hover {
+  color: rgb(134, 123, 123) !important;
+}
+
+
+footer .social-icons a {
+  background-color: #dce5e4;
+  color: rgba(4, 42, 4, 0.901);
+  border-radius: 50%;
+  padding: 10px;
+  font-size: 14px;
+}
+
+footer .social-icons a:hover {
+  color: white !important;
+  background-color: rgba(4, 42, 4, 0.901);
+}
+
+
+/* contact page */
+
+.contact-icon {
+  border-radius: 12px;
+  padding: 13px !important;
+}
+
+.contact-form input,
+.contact-form textarea {
+  border-radius: 15px;
+}
+
+.contact-form button {
+  background-color: rgb(33, 34, 35);
+}
+
+
+/* cart */
+
+.cart-ProductImage {
+  width: 180px;
+}
+
+td {
+  vertical-align: middle;
+}
+
+.product-quantity {
+  width: 50px;
+  height: 50px;
+}
+
+.cart-btn {
+  background-color: rgb(40, 42, 48);
+}
+
+/* Order Placment */
+
+.Order-Placment {
+  height: 500px;
+}
+
+.tanks-icon {
+  width: 100px;
+}
